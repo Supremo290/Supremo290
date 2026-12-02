@@ -2,7 +2,7 @@
 
 ### Computer Programmer · Mobile & Full-Stack Developer → Future AI Engineer
 
-I'm a **Computer Programmer** who builds mobile and web applications, from the backend API all the way to the screen people tap on. I enjoy turning everyday tasks into simple, reliable apps.
+I'm a **Computer Programmer** passionate about building mobile and web applications. I enjoy exploring new technologies, solving complex problems, and transforming creative ideas into meaningful digital experiences. I'm always eager to learn, grow, and develop solutions that make a difference.
 
 My long-term goal is to become an **AI Engineer**. Alongside software development, I'm building my foundation in data analysis, machine learning and cloud, so I can one day build intelligent systems that solve real-world problems.
 
