@@ -1,41 +1,73 @@
-# Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="35"> My name is Robbie Fuggan
-================================
+# Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="35"> I'm Robbie Fuggan
 
-Aspiring Data Analyst → Future AI Engineer
-------------------------------------------
+### Computer Programmer · Mobile & Full-Stack Developer → Future AI Engineer
 
-I'm an aspiring Data Analyst and future AI Engineer, currently building my foundation in data analysis, visualization, and intelligent systems.
+I'm a **Computer Programmer** at the Provincial Government of Cagayan, where I build mobile and web systems that make everyday government work easier for employees. I enjoy taking a feature from the backend API all the way to the screen people tap on.
 
-I'm passionate about transforming raw data into meaningful insights and gradually expanding my knowledge of AI to solve real-world problems.
+My long-term goal is to become an **AI Engineer**. Alongside my work in software development, I'm building my foundation in data analysis, machine learning and cloud, so I can one day build intelligent systems that solve real-world problems.
 
-* 🌍 I'm based in the Philippines
-* ✉️ You can contact me at [robbiefuggan2209@gmail.com](mailto:robbiefuggan2209@gmail.com)
-* 📊 I'm currently learning Python, SQL, Power BI, Tableau, and Excel
-* 💻 I also have experience with HTML, CSS, JavaScript, TypeScript, Angular 8, MySQL, and PostgreSQL
+* 🌍 Based in Cagayan, Philippines
+* 📱 Building a government employee mobile app with **React Native, Expo and Laravel**
+* 🚌 Building a ride-coordination web platform with **SvelteKit, TypeScript and PostgreSQL**
+* 🌱 Learning server deployment, data analytics, and the foundations of machine learning
+* ✉️ Reach me at [robbiefuggan2209@gmail.com](mailto:robbiefuggan2209@gmail.com)
 
-### Technologies & Tools
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=angular" height="40" alt="Angular" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
-</div>
+### 🛠️ Tech I Work With
 
-### Socials
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,php,py,html,css" alt="TypeScript, JavaScript, PHP, Python, HTML, CSS" />
+
+**Mobile & Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,svelte,angular,tailwind" alt="React Native, Svelte, Angular, Tailwind CSS" />
+<br />
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=laravel,mysql,postgres,supabase,sqlite,firebase" alt="Laravel, MySQL, PostgreSQL, Supabase, SQLite, Firebase" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" alt="Git, GitHub, VS Code, Android Studio" />
+
+---
+
+### 📚 Currently Learning
+
+**Deployment & Servers**
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu" alt="Linux, Ubuntu" />
+
+**Data Analytics**
+
+<img src="https://skillicons.dev/icons?i=py" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" alt="Tableau" />
+
+---
+
+### 🚀 Next on My Roadmap: AI Engineering
+
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,docker,aws,gcp" alt="scikit-learn, TensorFlow, PyTorch, Docker, AWS, Google Cloud" />
+<br />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+
+1. **Data foundations:** Python, Pandas, NumPy, SQL and data visualization
+2. **Machine learning:** scikit-learn, then deep learning with TensorFlow and PyTorch
+3. **AI in real apps:** connecting AI models and APIs to the mobile and web systems I build
+4. **Cloud & deployment:** Docker, AWS and Google Cloud to ship it all to production
+
+---
+
+### 🤝 Socials
 
 <p align="left">
   <a href="https://www.github.com/Supremo290" target="_blank" rel="noreferrer">
@@ -55,7 +87,7 @@ I'm passionate about transforming raw data into meaningful insights and graduall
   </a>
 </p>
 
-### My GitHub Stats
+### 📈 My GitHub Stats
 
 <a href="https://github.com/Supremo290">
   <img src="https://streak-stats.demolab.com/?user=Supremo290&stroke=ffffff&background=000000&ring=6366f1&fire=6366f1&currStreakNum=ffffff&currStreakLabel=6366f1&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Robbie's GitHub streak" />
